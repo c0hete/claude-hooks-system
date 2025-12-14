@@ -1,0 +1,41 @@
+# Claude Hooks System - .gitignore
+# Only README.md is public, everything else is private
+
+# Allow only the README and .gitignore
+/*
+!/README.md
+!/.gitignore
+
+# Allow directory structure (but not contents)
+!core/
+core/*
+!core/.gitkeep
+
+!templates/
+templates/*
+!templates/.gitkeep
+
+!installers/
+installers/*
+!installers/.gitkeep
+
+# Block completely (sensitive info)
+docs/
+config/
+
+# Logs and history
+*.log
+*.jsonl
+history/
+locks/
+
+# Local configurations
+*.local.json
+*.local.ps1
+
+# Windows junk
+Thumbs.db
+desktop.ini
+
+# PowerShell temp
+*.ps1~
